@@ -1,4 +1,9 @@
 # Rokid RV101 与小米 14 使用和维护指南
+从 
+通过网盘分享的文件：智能眼镜
+链接: https://pan.baidu.com/s/1WeDxClwb5_pkGdI0FCqNeQ?pwd=pp2w 提取码: pp2w 
+--来自百度网盘超级会员v4的分享 下载模型的onnx文件
+并放到 `手机源码/app/src/main/assets`
 
 ## 一、安装和首次配对
 
