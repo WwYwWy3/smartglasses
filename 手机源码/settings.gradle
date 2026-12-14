@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories { google(); mavenCentral(); gradlePluginPortal() }
+}
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://maven.rokid.com/repository/maven-public/"); content { includeGroup 'com.rokid.cxr' } }
+    }
+}
+rootProject.name = "RokidPhone"
+include ':app'
